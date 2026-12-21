@@ -1,23 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.loopdot.in/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.loopdot.in/compare-delivery-apps.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/compare-manual-whatsapp.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/compare-own-app.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/features.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/pricing.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/solution-cafes.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/solution-cloud.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/solution-family.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/solution-hotel.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/solution-qsr.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/solution-sweets.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/solutions.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/tool-commission-calculator.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/tool-table-qr.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/tool-whatsapp-link.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/tools.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.loopdot.in/privacy-policy.html</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
-  <url><loc>https://www.loopdot.in/terms.html</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
-  <url><loc>https://www.loopdot.in/data-deletion.html</loc><lastmod>2026-12-21</lastmod><priority>0.5</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://www.loopdot.in/</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority><image:image><image:loc>https://www.loopdot.in/img/og.jpg</image:loc><image:title>Loopdot WhatsApp ordering for restaurants</image:title></image:image><image:image><image:loc>https://www.loopdot.in/img/ph-menu.webp</image:loc><image:title>WhatsApp ordering menu on a phone</image:title></image:image><image:image><image:loc>https://www.loopdot.in/img/ds-kitchen.webp</image:loc><image:title>Kitchen display screen with order tickets</image:title></image:image><image:image><image:loc>https://www.loopdot.in/img/ds-board.webp</image:loc><image:title>Live orders dashboard</image:title></image:image><image:image><image:loc>https://www.loopdot.in/img/ds-analytics.webp</image:loc><image:title>Sales analytics dashboard</image:title></image:image></url>
+  <url><loc>https://www.loopdot.in/about</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/compare-delivery-apps</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/compare-manual-whatsapp</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/compare-own-app</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/contact</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/data-deletion</loc><lastmod>2026-12-21</lastmod><priority>0.3</priority></url>
+  <url><loc>https://www.loopdot.in/features</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority><image:image><image:loc>https://www.loopdot.in/img/ds-board.webp</image:loc><image:title>Live orders dashboard</image:title></image:image><image:image><image:loc>https://www.loopdot.in/img/ds-kitchen.webp</image:loc><image:title>Kitchen display screen</image:title></image:image><image:image><image:loc>https://www.loopdot.in/img/ds-tables.webp</image:loc><image:title>Table QR ordering</image:title></image:image><image:image><image:loc>https://www.loopdot.in/img/ds-pos.webp</image:loc><image:title>Counter POS</image:title></image:image><image:image><image:loc>https://www.loopdot.in/img/ds-analytics.webp</image:loc><image:title>Sales analytics</image:title></image:image><image:image><image:loc>https://www.loopdot.in/img/ph-cart.webp</image:loc><image:title>WhatsApp order cart</image:title></image:image><image:image><image:loc>https://www.loopdot.in/img/ph-placed.webp</image:loc><image:title>Order placed confirmation on WhatsApp</image:title></image:image></url>
+  <url><loc>https://www.loopdot.in/pricing</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/privacy</loc><lastmod>2026-12-21</lastmod><priority>0.3</priority></url>
+  <url><loc>https://www.loopdot.in/solution-cafes</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/solution-cloud</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/solution-family</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/solution-hotel</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/solution-qsr</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/solution-sweets</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/solutions</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/terms</loc><lastmod>2026-12-21</lastmod><priority>0.3</priority></url>
+  <url><loc>https://www.loopdot.in/tool-commission-calculator</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/tool-table-qr</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/tool-whatsapp-link</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.loopdot.in/tools</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
 </urlset>

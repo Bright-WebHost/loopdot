@@ -1,0 +1,43 @@
+# Loopdot
+
+> Loopdot is a WhatsApp ordering system for restaurants in India. Customers order on WhatsApp, through a menu link or by scanning a QR code. An AI assistant replies in 100+ languages, customers pay by UPI before cooking starts, and every order appears on a kitchen display screen. Direct orders carry zero commission, and the restaurant keeps every customer's number. Loopdot is built by Bright Media Tech in Mangaluru, Karnataka.
+
+Key facts:
+- For family restaurants, cafés and bakeries, cloud kitchens, quick service restaurants, hotel restaurants, and sweet shops and snack stores across India.
+- Features: WhatsApp AI ordering, digital menu and checkout, QR takeaway, table QR ordering, voice message orders, live orders dashboard, kitchen display screen, counter POS, rider assignment with delivery updates, cashback loyalty wallet, WhatsApp offer messages and sales analytics.
+- Zero commission on direct orders. Works alongside delivery partners and an existing POS. The restaurant keeps its existing WhatsApp business number.
+- Pricing: one flat monthly fee based on the restaurant's size, with setup and counter billing included. Month-to-month with no lock-in. Prices are shared on a 20-minute call.
+- Go-live in 7 to 10 days. Loopdot sets up the menu, the WhatsApp number and the dashboard.
+- Live at Oceana Restaurant, Mangaluru.
+- Demo: message +91 96634 28354 on WhatsApp (https://wa.me/919663428354) to place a test order. Sales: +91 91801 08354. Support: +91 77952 40605, support@loopdot.in.
+
+## Main pages
+- [Home](https://www.loopdot.in/): overview, how ordering works, FAQ and revenue calculator
+- [Features](https://www.loopdot.in/features): every feature for ordering, running the kitchen and bringing customers back
+- [Solutions](https://www.loopdot.in/solutions): how Loopdot fits each restaurant type
+- [Pricing](https://www.loopdot.in/pricing): how pricing works, with a pricing FAQ
+- [About](https://www.loopdot.in/about): the company and where Loopdot is live
+- [Contact](https://www.loopdot.in/contact): sales, support, demo and office address
+
+## Solutions by restaurant type
+- [Family restaurants](https://www.loopdot.in/solution-family)
+- [Cafés and bakeries](https://www.loopdot.in/solution-cafes)
+- [Cloud kitchens](https://www.loopdot.in/solution-cloud)
+- [Quick service restaurants](https://www.loopdot.in/solution-qsr)
+- [Hotel restaurants](https://www.loopdot.in/solution-hotel)
+- [Sweet shops and snack stores](https://www.loopdot.in/solution-sweets)
+
+## Comparisons
+- [Loopdot vs delivery apps alone](https://www.loopdot.in/compare-delivery-apps)
+- [Loopdot vs taking WhatsApp orders by hand](https://www.loopdot.in/compare-manual-whatsapp)
+- [Loopdot vs building your own app or website](https://www.loopdot.in/compare-own-app)
+
+## Free tools
+- [WhatsApp order link and QR code generator](https://www.loopdot.in/tool-whatsapp-link)
+- [Table QR code sticker maker](https://www.loopdot.in/tool-table-qr)
+- [Delivery app commission calculator](https://www.loopdot.in/tool-commission-calculator)
+
+## Optional
+- [Privacy policy](https://www.loopdot.in/privacy)
+- [Terms of service](https://www.loopdot.in/terms)
+- [Data deletion instructions](https://www.loopdot.in/data-deletion)
