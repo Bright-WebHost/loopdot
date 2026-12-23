@@ -233,3 +233,6 @@ footer small{font-size:12.5px;border-top:1px solid rgba(255,255,255,.12);padding
 .steps.hs h3{font:800 17px/1.3 var(--fr);color:var(--ink);margin:0 0 4px}
 .steps.hs p{font-size:14.5px;color:var(--muted);margin:0}
 @media(min-width:860px){.steps.hs.c3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.tpb{display:inline-flex;align-items:center;gap:7px;margin-top:20px;padding:8px 14px 8px 11px;border:1px solid rgba(15,61,204,.18);background:#fff;border-radius:999px;font:600 12.5px/1.2 var(--body);color:var(--soft)}.tpb svg{color:#0866FF;flex:none}.tpb b{color:var(--ink);font-weight:800}.tpb .sep{opacity:.5}.tpb>span{line-height:1.35}
+.tpb .mtp{color:#0866FF}
