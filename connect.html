@@ -67,7 +67,7 @@
 <script>
 (function(){var els=[].slice.call(document.querySelectorAll('.rv,.mock,.loopline'));
 if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0,rootMargin:'0px 0px -6% 0px'});
 els.forEach(function(e){io.observe(e)});})();
 </script><script>(function(){var b=document.getElementById('mb'),m=document.getElementById('mm');if(!b)return;b.addEventListener('click',function(){var o=m.classList.toggle('on');b.setAttribute('aria-expanded',o);});})();</script><script>
 (function(){
