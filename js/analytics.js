@@ -3,11 +3,12 @@
    GA4_ID:     Google Analytics 4 > Admin > Data streams > Web > Measurement ID (looks like G-ABC123XYZ)
    CLARITY_ID: clarity.microsoft.com > Settings > Overview > Project ID (looks like k8x2abcd1e)   */
 var LOOPDOT_ANALYTICS = {
-  GA4_ID: '',
+  GA4_ID: 'G-4NH431CRLM',
   CLARITY_ID: ''
 };
 
 (function (cfg) {
+  if (/^\/connect(\.html)?\/?$/.test(location.pathname)) return; // Meta onboarding page: no third-party scripts
   var ga = cfg.GA4_ID, cl = cfg.CLARITY_ID;
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { dataLayer.push(arguments); };
